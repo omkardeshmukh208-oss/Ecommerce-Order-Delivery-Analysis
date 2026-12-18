@@ -103,6 +103,8 @@ The project includes:
 
 ## Power BI Dashboard
 
+![Power BI Dashboard](images/dashboard.png)
+
 The Power BI dashboard includes five visualizations:
 
 1. Monthly Orders Trend
